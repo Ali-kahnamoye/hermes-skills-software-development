@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#1F6FEB</color>
+    <color name="brand_dark">#12408A</color>
+    <color name="surface">#F7F8FA</color>
+    <color name="ink">#12161C</color>
+    <color name="ink_soft">#5B6673</color>
+    <color name="card">#FFFFFF</color>
+</resources>

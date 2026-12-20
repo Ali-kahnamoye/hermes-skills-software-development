@@ -1,0 +1,816 @@
+{
+  "generated": "2026-12-20",
+  "repo": "Ali-kahnamoye/hermes-skills-software-development",
+  "skill_count": 39,
+  "total_files": 872,
+  "total_bytes": 8077161,
+  "categories": {
+    "software-development": 39
+  },
+  "skills": [
+    {
+      "name": "android-apk-cli",
+      "description": "Build, sign and ship Android APKs without Studio or Gradle.",
+      "category": "software-development",
+      "path": "skills/software-development/android-apk-cli",
+      "skill_md": "skills/software-development/android-apk-cli/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "android",
+        "apk",
+        "aapt2",
+        "d8",
+        "apksigner",
+        "kotlin",
+        "java",
+        "no-gradle",
+        "sideload"
+      ],
+      "files": 45,
+      "bytes": 104497,
+      "dirs": [
+        "alikah",
+        "com",
+        "drawable",
+        "example",
+        "layout",
+        "mipmap-hdpi",
+        "mipmap-mdpi",
+        "mipmap-xhdpi",
+        "mipmap-xxhdpi",
+        "mipmap-xxxhdpi",
+        "notes",
+        "references",
+        "res",
+        "scripts",
+        "src",
+        "starter",
+        "starter-kotlin",
+        "templates",
+        "values"
+      ]
+    },
+    {
+      "name": "android-custom-rom-flashing",
+      "description": "Use when flashing a ROM/GSI or installing APKs over adb.",
+      "category": "software-development",
+      "path": "skills/software-development/android-custom-rom-flashing",
+      "skill_md": "skills/software-development/android-custom-rom-flashing/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "Android",
+        "GSI",
+        "Treble",
+        "Samsung",
+        "Odin",
+        "TWRP",
+        "ROM"
+      ],
+      "files": 5,
+      "bytes": 36016,
+      "dirs": [
+        "references",
+        "scripts"
+      ]
+    },
+    {
+      "name": "antigravity-patch",
+      "description": "Patch and run Google Antigravity in restricted regions.",
+      "category": "software-development",
+      "path": "skills/software-development/antigravity-patch",
+      "skill_md": "skills/software-development/antigravity-patch/SKILL.md",
+      "version": "1.1.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "antigravity",
+        "vpn",
+        "geo-block",
+        "ffmpeg",
+        "windows"
+      ],
+      "files": 1,
+      "bytes": 9903,
+      "dirs": []
+    },
+    {
+      "name": "brainstorming",
+      "description": "Use when starting any new build, feature, or design work.",
+      "category": "software-development",
+      "path": "skills/software-development/brainstorming",
+      "skill_md": "skills/software-development/brainstorming/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 8,
+      "bytes": 79369,
+      "dirs": [
+        "scripts"
+      ]
+    },
+    {
+      "name": "caveman",
+      "description": "Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, \"caveman mode\", \"talk like caveman\", \"be brief\", \"less tokens\". Stays on until \"stop caveman\" or \"normal mode\".",
+      "category": "software-development",
+      "path": "skills/software-development/caveman",
+      "skill_md": "skills/software-development/caveman/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 2,
+      "bytes": 7708,
+      "dirs": []
+    },
+    {
+      "name": "caveman-compress",
+      "description": "Compress a memory file such as CLAUDE.md or a todo list into caveman format to save input tokens, keeping a readable backup. Sends the file's text to the configured model provider. Trigger: /caveman-compress.",
+      "category": "software-development",
+      "path": "skills/software-development/caveman-compress",
+      "skill_md": "skills/software-development/caveman-compress/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 10,
+      "bytes": 116943,
+      "dirs": [
+        "scripts"
+      ]
+    },
+    {
+      "name": "claudeception",
+      "description": "Claudeception is a continuous learning system that extracts reusable knowledge from work sessions. Triggers: (1) /claudeception command to review session learnings, (2) \"save this as a skill\" or \"extract a skill from this\", (3) \"what did we learn?\", (4) After any task involving non-obvious debugging, workarounds, or trial-and-error discovery. Creates new Claude Code skills when valuable, reusable knowledge is identified.",
+      "category": "software-development",
+      "path": "skills/software-development/claudeception",
+      "skill_md": "skills/software-development/claudeception/SKILL.md",
+      "version": "3.0.0",
+      "author": "Claude Code",
+      "license": "",
+      "tags": [],
+      "files": 10,
+      "bytes": 50453,
+      "dirs": [
+        ".claude",
+        "continuous-learning",
+        "resources",
+        "scripts",
+        "skills"
+      ]
+    },
+    {
+      "name": "codebase-inspection",
+      "description": "Inspect codebases w/ pygount: LOC, languages, ratios.",
+      "category": "software-development",
+      "path": "skills/software-development/codebase-inspection",
+      "skill_md": "skills/software-development/codebase-inspection/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "LOC",
+        "Code Analysis",
+        "pygount",
+        "Codebase",
+        "Metrics",
+        "Repository"
+      ],
+      "files": 1,
+      "bytes": 3612,
+      "dirs": []
+    },
+    {
+      "name": "continuous-learning",
+      "description": "Continuous learning system that extracts reusable knowledge from work sessions. Triggers: (1) /continuous-learning command to review session learnings, (2) \"save this as a skill\" or \"extract a skill from this\", (3) \"what did we learn?\", (4) After any task involving non-obvious debugging, workarounds, or trial-and-error discovery. Creates new Claude Code skills when valuable, reusable knowledge is identified.",
+      "category": "software-development",
+      "path": "skills/software-development/claudeception/.claude/skills/continuous-learning",
+      "skill_md": "skills/software-development/claudeception/.claude/skills/continuous-learning/SKILL.md",
+      "version": "2.6.0",
+      "author": "Claude Code",
+      "license": "",
+      "tags": [],
+      "files": 1,
+      "bytes": 13608,
+      "dirs": []
+    },
+    {
+      "name": "diagnosing-superpowers",
+      "description": "Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is it doing\" — or wants to build a bug report for the superpowers maintainers, for the current session or a past one identified by id or path, on any harness.",
+      "category": "software-development",
+      "path": "skills/software-development/diagnosing-superpowers",
+      "skill_md": "skills/software-development/diagnosing-superpowers/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 20,
+      "bytes": 41699,
+      "dirs": [
+        "prompts",
+        "references",
+        "templates"
+      ]
+    },
+    {
+      "name": "dogfood",
+      "description": "Exploratory QA of web apps: find bugs, evidence, reports.",
+      "category": "software-development",
+      "path": "skills/software-development/dogfood",
+      "skill_md": "skills/software-development/dogfood/SKILL.md",
+      "version": "1.0.0",
+      "author": "Teknium (teknium1), Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "qa",
+        "testing",
+        "browser",
+        "web",
+        "dogfood"
+      ],
+      "files": 3,
+      "bytes": 13862,
+      "dirs": [
+        "references",
+        "templates"
+      ]
+    },
+    {
+      "name": "ecc-engineering",
+      "description": "Use when building, reviewing or verifying software: ECC gates.",
+      "category": "software-development",
+      "path": "skills/software-development/ecc-engineering",
+      "skill_md": "skills/software-development/ecc-engineering/SKILL.md",
+      "version": "1.0.0",
+      "author": "",
+      "license": "",
+      "tags": [
+        "software-engineering",
+        "tdd",
+        "code-review",
+        "verification",
+        "security",
+        "planning",
+        "refactoring",
+        "architecture",
+        "testing",
+        "ecc"
+      ],
+      "files": 539,
+      "bytes": 4235788,
+      "dirs": [
+        "agents",
+        "angular",
+        "arkts",
+        "common",
+        "cpp",
+        "csharp",
+        "dart",
+        "docs",
+        "fsharp",
+        "golang",
+        "java",
+        "kotlin",
+        "library",
+        "nuxt",
+        "perl",
+        "php",
+        "python",
+        "react",
+        "react-native",
+        "references",
+        "ruby",
+        "rules",
+        "rust",
+        "scripts",
+        "skills",
+        "swift",
+        "typescript",
+        "vue",
+        "web"
+      ]
+    },
+    {
+      "name": "execplan",
+      "description": "When writing complex features or significant refactors or user ask explicitly, use an ExecPlan from design to implementation.",
+      "category": "software-development",
+      "path": "skills/software-development/execplan",
+      "skill_md": "skills/software-development/execplan/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 3,
+      "bytes": 16129,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "executing-plans",
+      "description": "Use when executing a written plan task by task with checks.",
+      "category": "software-development",
+      "path": "skills/software-development/executing-plans",
+      "skill_md": "skills/software-development/executing-plans/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 3,
+      "bytes": 21393,
+      "dirs": [
+        "scripts"
+      ]
+    },
+    {
+      "name": "game-packet-routing",
+      "description": "Use when building game ping/latency or packet-routing tools.",
+      "category": "software-development",
+      "path": "skills/software-development/game-packet-routing",
+      "skill_md": "skills/software-development/game-packet-routing/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "networking",
+        "gaming",
+        "wireguard",
+        "ping",
+        "packet-loss",
+        "riot",
+        "steam",
+        "iran",
+        "rust"
+      ],
+      "files": 1,
+      "bytes": 8548,
+      "dirs": []
+    },
+    {
+      "name": "github",
+      "description": "GitHub via gh CLI: PRs, issues, reviews, repos, auth.",
+      "category": "software-development",
+      "path": "skills/software-development/github",
+      "skill_md": "skills/software-development/github/SKILL.md",
+      "version": "2.0.0",
+      "author": "Ben Barclay (benbarclay), Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "github",
+        "gh",
+        "git",
+        "pull-requests",
+        "issues",
+        "code-review",
+        "repos",
+        "auth",
+        "ci"
+      ],
+      "files": 20,
+      "bytes": 102641,
+      "dirs": [
+        "references",
+        "scripts",
+        "templates"
+      ]
+    },
+    {
+      "name": "graphify",
+      "description": "Use for any question about a codebase, its architecture, file relationships, or project content — especially when graphify-out/ exists, where the existing graph should answer the question before any raw file search. Turns any input (code, docs, papers, images, videos) into a persistent knowledge graph with god nodes, community detection, and query/path/explain tools.",
+      "category": "software-development",
+      "path": "skills/software-development/graphify",
+      "skill_md": "skills/software-development/graphify/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 9,
+      "bytes": 104020,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "gstack",
+      "description": "Install and use gstack in Capy and Claude Code. Load at session start to check this machine, and for gstack planning, code review, debugging, QA, design, security, documentation, and shipping workflows.",
+      "category": "software-development",
+      "path": "skills/software-development/gstack",
+      "skill_md": "skills/software-development/gstack/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 5,
+      "bytes": 71278,
+      "dirs": [
+        "scripts"
+      ]
+    },
+    {
+      "name": "idea-to-design-doc",
+      "description": "Use when turning a rough idea into a focused product/design Markdown doc through guided questions, without moving into implementation too early.",
+      "category": "software-development",
+      "path": "skills/software-development/idea-to-design-doc",
+      "skill_md": "skills/software-development/idea-to-design-doc/SKILL.md",
+      "version": "1.1.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "idea-workflow",
+        "note-taking",
+        "product-design",
+        "design-doc",
+        "brainstorming"
+      ],
+      "files": 1,
+      "bytes": 6274,
+      "dirs": []
+    },
+    {
+      "name": "idea-to-implementation-doc",
+      "description": "Use when reviewing one specific idea/design doc, researching similar products, and producing a separate technical implementation plan or roadmap.",
+      "category": "software-development",
+      "path": "skills/software-development/idea-to-implementation-doc",
+      "skill_md": "skills/software-development/idea-to-implementation-doc/SKILL.md",
+      "version": "1.1.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "idea-workflow",
+        "implementation",
+        "roadmap",
+        "research",
+        "planning"
+      ],
+      "files": 2,
+      "bytes": 18012,
+      "dirs": [
+        "templates"
+      ]
+    },
+    {
+      "name": "per-app-vpn-routing",
+      "description": "Use when only one app should use a VPN or proxy.",
+      "category": "software-development",
+      "path": "skills/software-development/per-app-vpn-routing",
+      "skill_md": "skills/software-development/per-app-vpn-routing/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "vpn",
+        "proxy",
+        "split-tunneling",
+        "network",
+        "isolation"
+      ],
+      "files": 2,
+      "bytes": 10601,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "planning-with-files",
+      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit session-catchup.py --metadata reads same-project local agent session records and emits aggregate counts only; --replay may emit bounded nonce-framed excerpts. Optional gated mode can request continuation only when the host supports it and never runs commands declared in Markdown. The skill has no network upload path. Use for research or work needing 5+ tool calls.",
+      "category": "software-development",
+      "path": "skills/software-development/planning-with-files",
+      "skill_md": "skills/software-development/planning-with-files/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 34,
+      "bytes": 636528,
+      "dirs": [
+        "evals",
+        "scripts",
+        "templates"
+      ]
+    },
+    {
+      "name": "playwright-core",
+      "description": "Battle-tested Playwright patterns for writing and debugging reliable E2E, API, component, visual, accessibility, and security tests. Use when you need locator strategy, assertions, fixtures, network mocking, auth flows, trace debugging, or framework recipes for React, Next.js, Vue, and Angular. TypeScript and JavaScript.",
+      "category": "software-development",
+      "path": "skills/software-development/playwright-core",
+      "skill_md": "skills/software-development/playwright-core/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 51,
+      "bytes": 1621115,
+      "dirs": []
+    },
+    {
+      "name": "playwright-qa",
+      "description": "QA engineering workflows on top of Playwright. Use when a QA engineer asks to design test cases from a ticket, PRD or acceptance criteria, decide what to automate, write a bug report from a failing test or trace, convert manual test cases (TestRail, Xray, CSV) into Playwright specs with case-ID traceability, or review Playwright test code and pull requests.",
+      "category": "software-development",
+      "path": "skills/software-development/playwright-qa",
+      "skill_md": "skills/software-development/playwright-qa/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 5,
+      "bytes": 32068,
+      "dirs": []
+    },
+    {
+      "name": "py-side6-gui-design",
+      "description": "Use when designing a PySide6/PyQt desktop GUI.",
+      "category": "software-development",
+      "path": "skills/software-development/py-side6-gui-design",
+      "skill_md": "skills/software-development/py-side6-gui-design/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 11,
+      "bytes": 47784,
+      "dirs": [
+        "assets",
+        "references",
+        "scripts",
+        "stylesheets",
+        "templates"
+      ]
+    },
+    {
+      "name": "python-debugpy",
+      "description": "Debug Python: pdb REPL + debugpy remote (DAP).",
+      "category": "software-development",
+      "path": "skills/software-development/python-debugpy",
+      "skill_md": "skills/software-development/python-debugpy/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "debugging",
+        "python",
+        "pdb",
+        "debugpy",
+        "breakpoints",
+        "dap",
+        "post-mortem"
+      ],
+      "files": 1,
+      "bytes": 15383,
+      "dirs": []
+    },
+    {
+      "name": "requesting-code-review",
+      "description": "Pre-commit review: security scan, quality gates, auto-fix.",
+      "category": "software-development",
+      "path": "skills/software-development/requesting-code-review",
+      "skill_md": "skills/software-development/requesting-code-review/SKILL.md",
+      "version": "2.1.0",
+      "author": "Hermes Agent (adapted from obra/superpowers + MorAlekss)",
+      "license": "MIT",
+      "tags": [
+        "code-review",
+        "security",
+        "verification",
+        "quality",
+        "pre-commit",
+        "auto-fix"
+      ],
+      "files": 1,
+      "bytes": 8781,
+      "dirs": []
+    },
+    {
+      "name": "rust-egui-windows-app",
+      "description": "Use when shipping a Rust egui Windows desktop app.",
+      "category": "software-development",
+      "path": "skills/software-development/rust-egui-windows-app",
+      "skill_md": "skills/software-development/rust-egui-windows-app/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "rust",
+        "egui",
+        "eframe",
+        "windows",
+        "desktop",
+        "native-messaging",
+        "browser-extension"
+      ],
+      "files": 4,
+      "bytes": 28808,
+      "dirs": [
+        "references",
+        "scripts"
+      ]
+    },
+    {
+      "name": "simplify-code",
+      "description": "Parallel 4-agent cleanup of recent code changes.",
+      "category": "software-development",
+      "path": "skills/software-development/simplify-code",
+      "skill_md": "skills/software-development/simplify-code/SKILL.md",
+      "version": "1.1.0",
+      "author": "Hermes Agent (inspired by Claude Code /simplify)",
+      "license": "MIT",
+      "tags": [
+        "code-review",
+        "cleanup",
+        "refactor",
+        "delegation",
+        "subagent",
+        "parallel",
+        "simplify"
+      ],
+      "files": 1,
+      "bytes": 14694,
+      "dirs": []
+    },
+    {
+      "name": "Skill Factory",
+      "description": "A meta-skill that silently watches your workflows and automatically generates reusable Hermes skills from them.",
+      "category": "software-development",
+      "path": "skills/software-development/skill-factory",
+      "skill_md": "skills/software-development/skill-factory/SKILL.md",
+      "version": "1.0.0",
+      "author": "community",
+      "license": "",
+      "tags": [
+        "meta",
+        "automation",
+        "skills",
+        "learning",
+        "productivity"
+      ],
+      "files": 1,
+      "bytes": 7419,
+      "dirs": []
+    },
+    {
+      "name": "spike",
+      "description": "Throwaway experiments to validate an idea before build.",
+      "category": "software-development",
+      "path": "skills/software-development/spike",
+      "skill_md": "skills/software-development/spike/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent (adapted from gsd-build/get-shit-done)",
+      "license": "MIT",
+      "tags": [
+        "spike",
+        "prototype",
+        "experiment",
+        "feasibility",
+        "throwaway",
+        "exploration",
+        "research",
+        "planning",
+        "mvp",
+        "proof-of-concept"
+      ],
+      "files": 1,
+      "bytes": 8723,
+      "dirs": []
+    },
+    {
+      "name": "systematic-debugging",
+      "description": "4-phase root cause debugging: understand bugs before fixing.",
+      "category": "software-development",
+      "path": "skills/software-development/systematic-debugging",
+      "skill_md": "skills/software-development/systematic-debugging/SKILL.md",
+      "version": "1.1.0",
+      "author": "Hermes Agent (adapted from obra/superpowers)",
+      "license": "MIT",
+      "tags": [
+        "debugging",
+        "troubleshooting",
+        "problem-solving",
+        "root-cause",
+        "investigation"
+      ],
+      "files": 1,
+      "bytes": 14059,
+      "dirs": []
+    },
+    {
+      "name": "test-driven-development",
+      "description": "TDD: enforce RED-GREEN-REFACTOR, tests before code.",
+      "category": "software-development",
+      "path": "skills/software-development/test-driven-development",
+      "skill_md": "skills/software-development/test-driven-development/SKILL.md",
+      "version": "1.1.0",
+      "author": "Hermes Agent (adapted from obra/superpowers)",
+      "license": "MIT",
+      "tags": [
+        "testing",
+        "tdd",
+        "development",
+        "quality",
+        "red-green-refactor"
+      ],
+      "files": 1,
+      "bytes": 10300,
+      "dirs": []
+    },
+    {
+      "name": "understand",
+      "description": "Analyze a codebase to produce an interactive knowledge graph for understanding architecture, components, and relationships",
+      "category": "software-development",
+      "path": "skills/software-development/understand",
+      "skill_md": "skills/software-development/understand/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 57,
+      "bytes": 515847,
+      "dirs": [
+        "frameworks",
+        "languages",
+        "locales"
+      ]
+    },
+    {
+      "name": "understand-explain",
+      "description": "Use when you need a deep-dive explanation of a specific file, function, or module in the codebase",
+      "category": "software-development",
+      "path": "skills/software-development/understand-explain",
+      "skill_md": "skills/software-development/understand-explain/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 1,
+      "bytes": 5040,
+      "dirs": []
+    },
+    {
+      "name": "using-superpowers",
+      "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
+      "category": "software-development",
+      "path": "skills/software-development/using-superpowers",
+      "skill_md": "skills/software-development/using-superpowers/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 8,
+      "bytes": 20630,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "verification-before-completion",
+      "description": "Use when about to claim work is done, fixed, or passing.",
+      "category": "software-development",
+      "path": "skills/software-development/verification-before-completion",
+      "skill_md": "skills/software-development/verification-before-completion/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 1,
+      "bytes": 3534,
+      "dirs": []
+    },
+    {
+      "name": "windows-process-forensics",
+      "description": "Use when a process, port or file lock must be identified.",
+      "category": "software-development",
+      "path": "skills/software-development/windows-process-forensics",
+      "skill_md": "skills/software-development/windows-process-forensics/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes",
+      "license": "MIT",
+      "tags": [
+        "windows",
+        "processes",
+        "task-manager",
+        "file-locks",
+        "ports",
+        "troubleshooting"
+      ],
+      "files": 1,
+      "bytes": 3731,
+      "dirs": []
+    },
+    {
+      "name": "writing-plans",
+      "description": "Use when a spec exists and a multi-step plan is needed.",
+      "category": "software-development",
+      "path": "skills/software-development/writing-plans",
+      "skill_md": "skills/software-development/writing-plans/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 1,
+      "bytes": 10363,
+      "dirs": []
+    }
+  ]
+}

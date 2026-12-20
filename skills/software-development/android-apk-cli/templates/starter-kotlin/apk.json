@@ -1,0 +1,9 @@
+{
+  "appName": "starter",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "appId": "com.example.starter",
+  "minSdk": 26,
+  "targetSdk": 36,
+  "javaSource": 17
+}

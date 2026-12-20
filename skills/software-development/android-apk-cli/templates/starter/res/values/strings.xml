@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">یادداشت‌ها</string>
+    <string name="hint_note">یک یادداشت بنویس…</string>
+    <string name="btn_add">افزودن</string>
+    <string name="empty">هنوز یادداشتی نیست</string>
+    <string name="counter">%1$d یادداشت</string>
+    <string name="delete_hint">برای حذف، روی یادداشت نگه دار</string>
+</resources>

@@ -1,0 +1,9 @@
+{
+  "appName": "یادداشت‌ها",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "appId": "com.alikah.notes",
+  "minSdk": 26,
+  "targetSdk": 36,
+  "javaSource": 17
+}
